@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="calibrationIcon">calibration.jpg</file>
+        <file alias="carIcon">car_icon.png</file>
+        <file alias="homeIcon">home.png</file>
+        <file>map.qml</file>
+        <file>Main.qml</file>
+        <file>frontendPage.qml</file>
+        <file>homePage.qml</file>
+        <file>settingsPage.qml</file>
+        <file>red_car_icon.png</file>
+    </qresource>
+</RCC>
